@@ -60,7 +60,7 @@
             android:name=".service.OtpListener"
             android:enabled="true"
             android:exported="true"
-            android:label="SecureOTP Listener"
+            android:label="Auto-OTP Listener"
             android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
             <intent-filter>
                 <action android:name="android.service.notification.NotificationListenerService" />

@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">SecureOTP</string>
+    <string name="app_name">Auto-OTP</string>
     <string name="app_description">Automatically copy numeric OTPs from any notification - SMS, Email, Banking apps &amp; more</string>
     <string name="notification_access_label">Notification Access</string>
     <string name="grant_access">Grant Notification Access</string>

@@ -14,5 +14,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "OTP Extractor"
+rootProject.name = "auto-OTP"
 include(":app")

@@ -17,7 +17,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.otpextractor.secureotp"
+        applicationId = "com.pablowako.autootp"
         minSdk = 26
         targetSdk = 34
         versionCode = 5
